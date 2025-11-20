@@ -1,0 +1,9 @@
+torch
+transformers
+datasets
+sentencepiece
+marian-dev  # placeholder: pip name may be 'transformers' provides Marian, keep for reference
+pandas
+simalign
+scikit-learn
+tqdm
